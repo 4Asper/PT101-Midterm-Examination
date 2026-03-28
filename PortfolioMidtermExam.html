@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>DevPortfolio | Cheska Victorio</title>
+<title>DevPortfolio | Jasper Dave Reyes</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
@@ -493,11 +493,11 @@
             <span class="ml-auto text-xs text-slate-500 font-mono">Stage 01</span>
           </div>
           <p class="text-slate-400 leading-relaxed">
-            The first time I ran <code class="bg-slate-700 text-primary px-1.5 py-0.5 rounded text-xs font-mono">git init</code>, I had no idea what I was doing. The terminal looked intimidating — just a blinking cursor and a sea of unfamiliar commands. I treated it like a mystery box and just kept typing, half expecting it to break my computer.
+          I focused on the fundamentals of version control by cloning the project and making my first targeted change to the Hero Section. This taught me how to create a 'save point' for my branding
           </p>
           <div class="mt-4 flex flex-wrap gap-2">
-            <span class="px-2 py-1 bg-slate-700 text-slate-400 text-xs rounded-full font-mono">git init</span>
-            <span class="px-2 py-1 bg-slate-700 text-slate-400 text-xs rounded-full font-mono">git status</span>
+            <span class="px-2 py-1 bg-slate-700 text-slate-400 text-xs rounded-full font-mono">git clone</span>
+            <span class="px-2 py-1 bg-slate-700 text-slate-400 text-xs rounded-full font-mono">cd</span>
           </div>
         </div>
       </div>
@@ -514,12 +514,10 @@
             <span class="ml-auto text-xs text-slate-500 font-mono">Stage 02</span>
           </div>
           <p class="text-slate-400 leading-relaxed">
-            Learning what a commit really meant changed everything. It wasn't just "saving" — it was creating a checkpoint in time, a snapshot of your work that you could always return to. I started writing meaningful commit messages instead of the classic <span class="bg-slate-700 text-yellow-400 px-1.5 py-0.5 rounded text-xs font-mono">"asdfg"</span> or <span class="bg-slate-700 text-yellow-400 px-1.5 py-0.5 rounded text-xs font-mono">"final final v2"</span>.
-          </p>
+            "I successfully modified the student name within the codebase and used the terminal to stage and commit the change, maintaining a clean and traceable project history."
           <div class="mt-4 flex flex-wrap gap-2">
             <span class="px-2 py-1 bg-slate-700 text-slate-400 text-xs rounded-full font-mono">git add .</span>
             <span class="px-2 py-1 bg-slate-700 text-slate-400 text-xs rounded-full font-mono">git commit -m</span>
-            <span class="px-2 py-1 bg-slate-700 text-slate-400 text-xs rounded-full font-mono">git log</span>
           </div>
         </div>
       </div>
@@ -532,15 +530,14 @@
         <div class="p-6 rounded-2xl bg-slate-800/30 border border-slate-700/50 info-card">
           <div class="flex items-center gap-2 mb-3">
             <span class="material-symbols-outlined text-primary">upload</span>
-            <h4 class="text-white font-bold text-lg">Pushing to GitHub — The Big Moment</h4>
+            <h4 class="text-white font-bold text-lg">My Git Journey </h4>
             <span class="ml-auto text-xs text-slate-500 font-mono">Stage 03</span>
           </div>
           <p class="text-slate-400 leading-relaxed">
-            The first time I successfully ran <code class="bg-slate-700 text-primary px-1.5 py-0.5 rounded text-xs font-mono">git push origin main</code> and saw my code live on GitHub — I felt like I'd unlocked a superpower. My work was no longer trapped on my laptop. It was out there in the world, visible, shareable, and real.
-          </p>
+            Throughout this experience, I learned that every commit is a timestamp of my growth—from setting up the basic structure to fine-tuning my Personal Profile and About Me sections with precision. Git has transformed from a technical requirement into a 'developer diary' that ensures my work is always organized, traceable, and ready for the world to see."
           <div class="mt-4 p-4 rounded-xl bg-slate-900/60 border border-green-500/20">
-            <p class="text-green-400 font-mono text-xs">✓ Branch 'main' set up to track remote branch 'main' from 'origin'.</p>
-            <p class="text-green-400 font-mono text-xs">✓ Everything up-to-date</p>
+            <p class="text-green-400 font-mono text-xs">✓ Edit Profile Information</p>
+            <p class="text-green-400 font-mono text-xs">✓ Edit About Me Section</p>
           </div>
         </div>
       </div>
@@ -553,15 +550,13 @@
         <div class="p-6 rounded-2xl bg-slate-800/30 border border-slate-700/50 info-card">
           <div class="flex items-center gap-2 mb-3">
             <span class="material-symbols-outlined text-primary">merge</span>
-            <h4 class="text-white font-bold text-lg">Surviving the Merge Conflict</h4>
+            <h4 class="text-white font-bold text-lg">Troubleshooting & Deployment</h4>
             <span class="ml-auto text-xs text-slate-500 font-mono">Stage 04</span>
           </div>
           <p class="text-slate-400 leading-relaxed">
-            Nothing humbles you faster than your first merge conflict. Seeing those dreaded <span class="bg-slate-700 text-red-400 px-1.5 py-0.5 rounded text-xs font-mono">&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD</span> markers felt like staring into chaos. But working through it taught me to think carefully about how code changes interact — a skill that made me a far better collaborator.
-          </p>
+            During the sync process, I encountered an error—specifically a "rejected" push (non-fast-forward error). This happened because my local repository was out of sync with the changes on GitHub. It was a brief moment of frustration, but a great learning opportunity. To fix this, I used git pull --rebase origin main to fetch the remote changes and integrate them with my local work. Once the histories were aligned, I was able to successfully push my code. This taught me that Git isn't just about saving; it's about constant communication between my computer and the cloud.
           <div class="mt-4 flex flex-wrap gap-2">
             <span class="px-2 py-1 bg-red-900/40 text-red-400 text-xs rounded-full font-mono">CONFLICT detected</span>
-            <span class="px-2 py-1 bg-slate-700 text-slate-400 text-xs rounded-full font-mono">git merge</span>
             <span class="px-2 py-1 bg-green-900/40 text-green-400 text-xs rounded-full font-mono">conflict resolved ✓</span>
           </div>
         </div>
@@ -579,13 +574,13 @@
             <span class="ml-auto text-xs text-slate-500 font-mono">Stage 05</span>
           </div>
           <p class="text-slate-400 leading-relaxed">
-            Today, Git is second nature to me. Branching, rebasing, pull requests — these are no longer scary words; they're tools in my daily workflow. My GitHub has become my developer diary — a living record of growth, experiments, and projects I'm proud of. And this repo? It's just the beginning.
+            Today, Git is second nature. Concepts like branching, rebasing, and pull requests are no longer intimidating jargon; they are the precision tools I use to carve out my digital space. My GitHub has evolved into a developer diary—a living, breathing record of my technical growth, late-night experiments, and the projects I’m most proud of. This repository isn't just a folder; it's a launchpad.
           </p>
           <div class="mt-4 flex flex-wrap gap-2">
-            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded-full font-semibold">🌿 Branching</span>
-            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded-full font-semibold">🔀 Pull Requests</span>
-            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded-full font-semibold">⚙️ GitHub Actions</span>
-            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded-full font-semibold">🌍 Open Source</span>
+            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded-full font-semibold">🌿 Strategic Branching</span>
+            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded-full font-semibold">🔀 Collaborative Pull Requests</span>
+            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded-full font-semibold">⚙️ Automation with GitHub Actions</span>
+            <span class="px-2 py-1 bg-primary/20 text-primary text-xs rounded-full font-semibold">🌍Open Source Contributions</span>
           </div>
         </div>
       </div>
@@ -636,7 +631,7 @@
             <div class="size-10 rounded-full bg-slate-800 flex items-center justify-center">
               <span class="material-symbols-outlined text-primary text-sm">location_on</span>
             </div>
-            <span>Aurora, Philippines 🇵🇭</span>
+            <span>Aurora,Philippines 🇵🇭</span>
           </div>
         </div>
       </div>
